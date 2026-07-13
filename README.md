@@ -116,18 +116,5 @@ docker run -p 8080:8080 heart-disease-api
 
 ---
 
-## 🧑‍💻 Author
 
-**M R Vigneshwar**  
-[GitHub](https://github.com/vigneshwarmr) | [LinkedIn](https://www.linkedin.com/in/vigneshwarmr)
-
----
-
-## 📜 License
-
-This project is licensed under the [MIT License](LICENSE).
-
-
-
----
 
